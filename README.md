@@ -1,5 +1,7 @@
 # Robot actuator module
 
+![GitHub License](https://img.shields.io/github/license/kreier/actuator)
+
 The actuator or servomotor consists of 3 main parts:
 
 1. [Gearbox](gearbox) with reduction ratio 33:1
